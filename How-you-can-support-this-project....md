@@ -101,7 +101,7 @@ Machine Learning, Linear Regression, and Crypto Trading
 
 [https://levelup.gitconnected.com/machine-learning-linear-regression-and-crypto-trading-2e6d131aaf53](https://levelup.gitconnected.com/machine-learning-linear-regression-and-crypto-trading-2e6d131aaf53)
 
-Your help here would be greatly appreciated!
+**Your help here would be greatly appreciated!**
 
 ---
 
