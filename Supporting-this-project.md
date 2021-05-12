@@ -1,4 +1,4 @@
-# Support this project by following the author on Medium:
+# Support this project by following the author on Medium
 ## https://whittle.medium.com
 
 **Reading, applauding, and commenting on the authors articles helps fund this project!**
@@ -78,3 +78,9 @@ Machine Learning, Linear Regression, and Crypto Trading
 [https://levelup.gitconnected.com/machine-learning-linear-regression-and-crypto-trading-2e6d131aaf53](https://levelup.gitconnected.com/machine-learning-linear-regression-and-crypto-trading-2e6d131aaf53)
 
 Your help here would be greatly appreciated!
+
+---
+
+# Join our chat on Telegram
+
+[https://t.me/joinchat/09hYKfelbRY2MDNk](https://t.me/joinchat/09hYKfelbRY2MDNk)
